@@ -12,7 +12,8 @@ export const metadata: Metadata = { title: 'Пробная этикетка' };
 export default async function LabelsPage() {
   const location = findBarcode(stores[0], demo.product.barcode)!;
   const path = productPath(location);
-  const origin = process.env.NEXT_PUBLIC_SITE_ORIGIN || 'http://localhost:4173';
+  const localPort = process.env.NODE_ENV === 'development' ? 3000 : 4173;
+  const origin = process.env.NEXT_PUBLIC_SITE_ORIGIN || `http://localhost:${localPort}`;
   const url = new URL(publicAsset(`${path}/`), origin).href;
   const { name, barcode } = location.product;
   const [png, qr] = await Promise.all([
