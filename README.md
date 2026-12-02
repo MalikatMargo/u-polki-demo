@@ -19,4 +19,8 @@ npm run dev
 
 Приложение откроется на [localhost:3000](http://localhost:3000/). Команда `npm run build` создаёт статическую сборку в `out/`. Проверить её можно командой `python3 -m http.server 4173 --directory out`.
 
-GitHub Actions собирает и публикует сайт в GitHub Pages при обновлении ветки `main`.
+GitHub Pages публикует собранные файлы из ветки `gh-pages`. Для сборки по адресу этого репозитория используйте:
+
+```sh
+NEXT_PUBLIC_BASE_PATH=/u-polki-demo NEXT_PUBLIC_SITE_ORIGIN=https://malikatmargo.github.io npm run build
+```
