@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/u-polki-demo/_next/static/chunks/1ja1hs_eukjw9.js"
+3:"/u-polki-demo/_next/static/chunks/3_0nxna4kx-kj.js"
+4:I[22016,["$2","$3"],""]
+5:I[89384,["$2","$3"],"CityPicker"]
+6:I[39756,["$2","$3"],"default"]
+7:I[37457,["$2","$3"],"default"]
+8:"CallAnnouncements"
+9:I[80233,["$2","$3"],"$8"]
+10:"$Sreact.suspense"
+11:"/u-polki-demo/_next/static/chunks/1jk1-p8gipwor.js"
+12:"/u-polki-demo/_next/static/chunks/13d-oq4ha4i6_.js"
+13:I[84589,["$2","$3","$11","$12"],"ScanByStore"]
+14:I[97367,["$2","$3"],"OutletBoundary"]
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+:HL["/u-polki-demo/_next/static/chunks/185iqrmvhqj3l.css","style"]
+b:X
+e:X
+e:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"screen screen--scan","children":["$","$10",null,{"fallback":["$","header",null,{"className":"page-heading","children":["$","h1",null,{"children":"Сканировать штрихкод"}]}],"children":["$","$L13",null,{}]}]}],[["$","script","script-0",{"src":"/u-polki-demo/_next/static/chunks/1jk1-p8gipwor.js","async":true}],["$","script","script-1",{"src":"/u-polki-demo/_next/static/chunks/13d-oq4ha4i6_.js","async":true}]],["$","$L14",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$b"}}]]
+c:[["children",{"s":"scan","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/u-polki-demo/_next/static/chunks/185iqrmvhqj3l.css","precedence":"next"}],["$","script","script-0",{"src":"/u-polki-demo/_next/static/chunks/1ja1hs_eukjw9.js","async":true}],["$","script","script-1",{"src":"/u-polki-demo/_next/static/chunks/3_0nxna4kx-kj.js","async":true}]],["$","html",null,{"lang":"ru","children":["$","body",null,{"children":[["$","header",null,{"className":"site-header site-header--shared","children":["$","div",null,{"className":"site-header__inner","children":[["$","$L4",null,{"href":"/","className":"site-header__brand","aria-label":"У полки — на главную","children":[["$","span",null,{"className":"site-header__mark","aria-hidden":"true"}],["$","strong",null,{"children":"У полки"}]]}],["$","div",null,{"className":"site-header__shelf","aria-hidden":"true","children":["$","div",null,{"className":"site-header__shelf-scene","style":{"--shelf-apple":"url(\"/u-polki-demo/header-shelf/apple.webp\")","--shelf-milk":"url(\"/u-polki-demo/header-shelf/milk.webp\")","--shelf-croissant":"url(\"/u-polki-demo/header-shelf/croissant.webp\")","--shelf-jam":"url(\"/u-polki-demo/header-shelf/jam.webp\")","--shelf-pear":"url(\"/u-polki-demo/header-shelf/pear.webp\")"},"children":[["$","span",null,{"className":"site-header__shelf-plank"}],["$","span",null,{"className":"site-header__shelf-product","data-product":"apple"}],["$","span",null,{"className":"site-header__shelf-product","data-product":"milk"}],["$","span",null,{"className":"site-header__shelf-product","data-product":"croissant"}],["$","span",null,{"className":"site-header__shelf-product","data-product":"jam"}],["$","span",null,{"className":"site-header__shelf-product","data-product":"pear"}]]}]}],["$","$L5",null,{}]]}]}],["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","main",null,{"className":"screen screen--reading","children":[["$","header",null,{"className":"page-heading","children":[["$","h1",null,{"children":"Страница не найдена"}],["$","p",null,{"className":"page-heading__context","children":"Откройте нужную карточку в каталоге товаров."}]]}],["$","$L4",null,{"className":"text-link","href":"/catalog","children":"Каталог товаров"}]]}],[]]}],["$","$L9",null,{}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Сканировать штрихкод · У полки"}],["$","meta","1",{"name":"description","content":"Состав товара и вызов сотрудника магазина."}],["$","meta","2",{"name":"text-scale","content":"scale"}]]}]}],null]}],null]}],"p":"$@1b","v":null,"s":"$b"}},"a":"$@1c","u":"$@1d","b":"kBKPZGzSkLZLe8ggzp9cO"}
+15:null
+b:300
+1d:true
+b:C
+1c:0
+d:"$undefined"
+a:"$undefined"
+1b:"$undefined"
+16:"$undefined"

@@ -1,0 +1,28 @@
+1:"$Sreact.fragment"
+2:"/u-polki-demo/_next/static/chunks/1ja1hs_eukjw9.js"
+3:"/u-polki-demo/_next/static/chunks/3_0nxna4kx-kj.js"
+4:I[22016,["$2","$3"],""]
+5:I[89384,["$2","$3"],"CityPicker"]
+6:I[39756,["$2","$3"],"default"]
+7:I[37457,["$2","$3"],"default"]
+8:"CallAnnouncements"
+9:I[80233,["$2","$3"],"$8"]
+d:"$Sreact.suspense"
+e:"/u-polki-demo/_next/static/chunks/1jk1-p8gipwor.js"
+f:"/u-polki-demo/_next/static/chunks/13d-oq4ha4i6_.js"
+10:I[84589,["$2","$3","$e","$f"],"ScanByStore"]
+11:I[97367,["$2","$3"],"OutletBoundary"]
+13:"ViewportBoundary"
+14:I[97367,["$2","$3"],"$13"]
+16:"MetadataBoundary"
+17:I[97367,["$2","$3"],"$16"]
+19:I[68027,["$2","$3"],"default",1]
+:HL["/u-polki-demo/_next/static/chunks/185iqrmvhqj3l.css","style"]
+b:X
+c:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"screen screen--scan","children":["$","$d",null,{"fallback":["$","header",null,{"className":"page-heading","children":["$","h1",null,{"children":"Сканировать штрихкод"}]}],"children":["$","$L10",null,{}]}]}],[["$","script","script-0",{"src":"/u-polki-demo/_next/static/chunks/1jk1-p8gipwor.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/u-polki-demo/_next/static/chunks/13d-oq4ha4i6_.js","async":true,"nonce":"$undefined"}]],["$","$L11",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":false,"v":null}}]]
+a:[["children",{"s":"scan","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qc"}]]
+0:{"P":null,"c":["","scan",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/u-polki-demo/_next/static/chunks/185iqrmvhqj3l.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/u-polki-demo/_next/static/chunks/1ja1hs_eukjw9.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/u-polki-demo/_next/static/chunks/3_0nxna4kx-kj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","children":["$","body",null,{"children":[["$","header",null,{"className":"site-header site-header--shared","children":["$","div",null,{"className":"site-header__inner","children":[["$","$L4",null,{"href":"/","className":"site-header__brand","aria-label":"У полки — на главную","children":[["$","span",null,{"className":"site-header__mark","aria-hidden":"true"}],["$","strong",null,{"children":"У полки"}]]}],["$","div",null,{"className":"site-header__shelf","aria-hidden":"true","children":["$","div",null,{"className":"site-header__shelf-scene","style":{"--shelf-apple":"url(\"/u-polki-demo/header-shelf/apple.webp\")","--shelf-milk":"url(\"/u-polki-demo/header-shelf/milk.webp\")","--shelf-croissant":"url(\"/u-polki-demo/header-shelf/croissant.webp\")","--shelf-jam":"url(\"/u-polki-demo/header-shelf/jam.webp\")","--shelf-pear":"url(\"/u-polki-demo/header-shelf/pear.webp\")"},"children":[["$","span",null,{"className":"site-header__shelf-plank"}],["$","span",null,{"className":"site-header__shelf-product","data-product":"apple"}],["$","span",null,{"className":"site-header__shelf-product","data-product":"milk"}],["$","span",null,{"className":"site-header__shelf-product","data-product":"croissant"}],["$","span",null,{"className":"site-header__shelf-product","data-product":"jam"}],["$","span",null,{"className":"site-header__shelf-product","data-product":"pear"}]]}]}],["$","$L5",null,{}]]}]}],["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"screen screen--reading","children":[["$","header",null,{"className":"page-heading","children":[["$","h1",null,{"children":"Страница не найдена"}],["$","p",null,{"className":"page-heading__context","children":"Откройте нужную карточку в каталоге товаров."}]]}],["$","$L4",null,{"className":"text-link","href":"/catalog","children":"Каталог товаров"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L9",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":"$L15"}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":"$L18"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$19",[["$","link","0",{"rel":"stylesheet","href":"/u-polki-demo/_next/static/chunks/185iqrmvhqj3l.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"kBKPZGzSkLZLe8ggzp9cO"}
+b:C
+15:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+12:null
+18:[["$","title","0",{"children":"Сканировать штрихкод · У полки"}],["$","meta","1",{"name":"description","content":"Состав товара и вызов сотрудника магазина."}],["$","meta","2",{"name":"text-scale","content":"scale"}]]

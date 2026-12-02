@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fshop\u002F[storeId]\u002F[zoneId]\u002F[productId]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()

@@ -1,0 +1,10 @@
+:HL["/u-polki-demo/_next/static/chunks/185iqrmvhqj3l.css","style"]
+:HL["/u-polki-demo/_next/static/chunks/2u6tetwuscsyi.css","style"]
+:HL["/u-polki-demo/_next/static/chunks/3shosfnl_m4fk.css","style"]
+:HL["/u-polki-demo/_next/static/chunks/0fm5tp8-i_tfc.css","style"]
+5:[["children",{"s":"__PAGE__","h":160}]]
+4:[["children",{"s":{"n":"productId","t":"d","k":"catalog-4235766","s":[]},"h":96,"c":"$Q5"}]]
+3:[["children",{"s":{"n":"zoneId","t":"d","k":"tea","s":[]},"h":96,"c":"$Q4"}]]
+2:[["children",{"s":{"n":"storeId","t":"d","k":"demo-store","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"shop","h":96,"c":"$Q2"}]]
+0:{"b":"kBKPZGzSkLZLe8ggzp9cO","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
